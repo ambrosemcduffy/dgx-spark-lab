@@ -11,17 +11,11 @@ inference workloads on dual NVIDIA DGX Sparks.
 ## Contents
 
 ### Inference Stacks
-- [TensorRT-LLM benchmarking for small office](./tensorrt-llm/...)
-- [SGLang notes](./sglang/...)
-- [vLLM single Spark - Llama 70B NVFP4](./vllm/...)
-- [vLLM dual Spark - Qwen 397B Int4](./vllm/...)
+- [TensorRT-LLM Small Office - Llama-3.1-8B-Instruct-NVFP4](./Inference/TensorRT_Small_Office.md)
+- [vLLM single Spark - Llama 70B NVFP4](./Inference/2026_03_28_vLLM_inference.md)
+- [OpenWebUI Multiple Scripts benchmarking](./Inference/2026_03_22_openWebUINotes.md)
+- [SGLang, vLLM, TensorRT Comparison notes](./Inference/2026_04_04_TensorRTLLM_SGLang_NIM.md)
 
-### Networking
-- [NCCL multi-node setup](./nccl/...)
-
-### Quantization
-- [NVFP4 quick reference](./quantization/...)
-- [Int4 AutoRound on dual Sparks](./quantization/...)
 
 ## About
 
